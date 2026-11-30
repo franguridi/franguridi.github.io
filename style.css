@@ -248,3 +248,12 @@ h3
 	font-size: 10px;
 	font-family: inherit;
 }
+
+/*--------------Statement----------------------*/
+.statement
+{
+	border: 1px solid #999;
+	background-color: #fff;
+	padding: 0.8em 1em;
+	margin: 1.5em 0 0.5em 0;
+}
